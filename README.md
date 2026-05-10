@@ -1,4 +1,4 @@
-# Syntecxhub_CVE_Scanner
+# Syntecxhub CVE Scanner
 
 A Python-based Vulnerability & CVE Scanner that performs:
 
